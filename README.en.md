@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 260｜Geometric Memory
+# XXD Panel 260｜Fine Lines, Round Seal · Geometric Reassembly · Incense Box
 
 **Turns your photo into a memory map made of geometric symbols, with a small subject and wide white space.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Run your fingertips over rough cotton paper and you can feel the tiny grains in the dry-brushed colour. The scene is broken into a few geometric shapes, with a round seal and several lines of small type alongside.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-01.png" alt="A conifer forest, rendered as a dry rubbing"><br><strong>A conifer forest, rendered as a dry rubbing</strong><br>In the forest road image, “穿过森林” (through the forest) is printed in the upper-left corner. The conifer forest has been turned into layered green triangles, with white specks showing through. Those once-damp treetops now feel like a dry rubbing, as if a sponge had been dabbed onto rough cotton paper.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-03.png" alt="Shadows keep the crowd moving"><br><strong>Shadows keep the crowd moving</strong><br>In the overhead zebra crossing image, the original photo is packed with people, but the finished image keeps only a dozen or so. Most are stepping towards the upper right, with long, thin shadows slanting from their feet. With the people spaced apart and their shadows stretched out, the frozen crowd still seems to be moving forward.</td>
+  </tr>
+</table>
+
+**Steal this trick:** When you write the prompt, start with the scale: keep the subject small and let the geometric shapes fade towards the edges. That leaves room for small type scattered through the open space, and gives the round seal and fine lines room to breathe, so the whole layout doesn't feel cramped.
+
+Copy this line:
+
+> Rough off-white paper background, subject reduced to geometric colour shapes with dry-brushed grain, placed at a small scale and fading in places; a mottled solid circle, a very fine axis line, and a few small words in the open space, muted colours.
+
+**When to use it:** Try it with an overhead shot or an open scene where the lines have a clear direction: a forest road, parallel railway tracks, a zebra crossing, or a broad expanse of brick paving.
+
+**Formerly:** Geometric Memory<br>**Keywords:** Geometric memory · Naïve storytelling · Geometric symbols · Paper feel · Extreme white space · Text on axes
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 260 prompt.
 
-- **What it looks like:** Only the core form that brings back the subject's identity and feeling remains, simplified in a naive way and then mapped with triangles, rectangles, circles, irregular geometric planes and fine lines that mark direction, distance and how things relate. These shapes can repeat, shift, overlap and fade, like a memory map that has been rearranged, never as decoration. Paper texture, grain and slight print error stay, while the shapes themselves remain clean and restrained. Colours come from the photo, narrowed to a few soft, quiet, time-worn ones. The subject is small and may sit off-centre, against the edge or cropped; a few small text fragments in any language, such as short phrases, words, numbers or observations, run along the geometric axes or align and offset with the shapes.
-- **Keywords:** Geometric memory · Naïve storytelling · Geometric symbols · Paper feel · Extreme white space · Text on axes
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

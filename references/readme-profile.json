@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 260｜Geometric Memory: turns a photo into a small-subject memory map — the key form simplified in a naive way and surrounded by triangles, rectangles, circles, irregular geometric planes and fine lines that express direction, distance and relationships, repeating, shifting, overlapping and fading in a light order, with paper texture, grain and slight print error, a soft, restrained, time-worn palette drawn from the photo, extreme white space, and small text fragments in any language — short phrases, words, numbers or notes — set along geometric axes or aligned with the shapes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-260 or asks for geometric memory-map, naive geometric storytelling or minimal editorial geometry from a photo.",
+  "skill_description": "XXD Panel 260｜Fine Lines, Round Seal · Geometric Reassembly · Incense Box: turns a photo into a small-subject memory map — the key form simplified in a naive way and surrounded by triangles, rectangles, circles, irregular geometric planes and fine lines that express direction, distance and relationships, repeating, shifting, overlapping and fading in a light order, with paper texture, grain and slight print error, a soft, restrained, time-worn palette drawn from the photo, extreme white space, and small text fragments in any language — short phrases, words, numbers or notes — set along geometric axes or aligned with the shapes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-260 or asks for geometric memory-map, naive geometric storytelling or minimal editorial geometry from a photo. Formerly Geometric Memory.",
   "short_description": "细线配圆印·几何抽象重组·线香纸盒：把照片收成几何符号组成的记忆地图，主体很小，文字沿几何轴线排",
   "zh-CN": {
     "name": "细线配圆印·几何抽象重组·线香纸盒",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Geometric Memory",
+    "name": "Fine Lines, Round Seal · Geometric Reassembly · Incense Box",
+    "old_name": "Geometric Memory",
+    "open": "Run your fingertips over rough cotton paper and you can feel the tiny grains in the dry-brushed colour. The scene is broken into a few geometric shapes, with a round seal and several lines of small type alongside.",
+    "points": [
+      {
+        "title": "A conifer forest, rendered as a dry rubbing",
+        "text": "In the forest road image, “穿过森林” (through the forest) is printed in the upper-left corner. The conifer forest has been turned into layered green triangles, with white specks showing through. Those once-damp treetops now feel like a dry rubbing, as if a sponge had been dabbed onto rough cotton paper.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "Shadows keep the crowd moving",
+        "text": "In the overhead zebra crossing image, the original photo is packed with people, but the finished image keeps only a dozen or so. Most are stepping towards the upper right, with long, thin shadows slanting from their feet. With the people spaced apart and their shadows stretched out, the frozen crowd still seems to be moving forward.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "When you write the prompt, start with the scale: keep the subject small and let the geometric shapes fade towards the edges. That leaves room for small type scattered through the open space, and gives the round seal and fine lines room to breathe, so the whole layout doesn't feel cramped.",
+    "trick_prompt": "Rough off-white paper background, subject reduced to geometric colour shapes with dry-brushed grain, placed at a small scale and fading in places; a mottled solid circle, a very fine axis line, and a few small words in the open space, muted colours.",
+    "when": "Try it with an overhead shot or an open scene where the lines have a clear direction: a forest road, parallel railway tracks, a zebra crossing, or a broad expanse of brick paving.",
     "tagline": "Turns your photo into a memory map made of geometric symbols, with a small subject and wide white space.",
     "look": "Only the core form that brings back the subject's identity and feeling remains, simplified in a naive way and then mapped with triangles, rectangles, circles, irregular geometric planes and fine lines that mark direction, distance and how things relate. These shapes can repeat, shift, overlap and fade, like a memory map that has been rearranged, never as decoration. Paper texture, grain and slight print error stay, while the shapes themselves remain clean and restrained. Colours come from the photo, narrowed to a few soft, quiet, time-worn ones. The subject is small and may sit off-centre, against the edge or cropped; a few small text fragments in any language, such as short phrases, words, numbers or observations, run along the geometric axes or align and offset with the shapes.",
     "traits": ["Geometric memory", "Naïve storytelling", "Geometric symbols", "Paper feel", "Extreme white space", "Text on axes"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "幾何の記憶",
-    "tagline": "写真を幾何学の記号でできた記憶の地図にします。主役は小さく、まわりは広い余白です。",
+    "name": "細線と円形の印・幾何学的な再構成・線香箱",
+    "old_name": "幾何の記憶",
+    "open": "指先でざらっとしたコットン紙をなぞると、かすれ塗りの色面に細かな粒が感じられます。実景をいくつかの幾何学的な形に分け、そばに丸い印と数行の小さな文字を添えています。",
+    "points": [
+      {
+        "title": "針葉樹の森がかすれた紙肌に",
+        "text": "森林の中の道路の絵は、左上に「穿过森林」（森を抜けて）とあります。森いっぱいの針葉樹が、重なり合う緑の三角形に置き換わり、表面には白い斑点も見えます。湿った樹冠が、粗いコットン紙にスポンジを押し当てたような、乾いた拓本に見えてきます。",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "影を引いて歩き続ける人たち",
+        "text": "真上から見た横断歩道の絵では、元の写真に大勢いた人が、仕上がりでは十数人ほどになっています。多くの人が右上へ踏み出し、足元には細長い影が斜めに伸びています。人と人の間隔が広がり、影が斜めに長く伸びることで、描かれた人たちがまだ歩き続けているように見えます。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "プロンプトを書くときは、まず大きさを伝えます。主役を小さく置き、幾何学的な形を端に向かって薄く消していきます。そうすると余白に小さな文字を散らせて、丸い印と細線もゆったり配置でき、画面が詰まって見えません。",
+    "trick_prompt": "ざらついた生成り色の紙を背景に、主役をかすれ塗りの粒がある幾何学的な色面に変え、小さく配置して一部を端に向かって薄く消す。余白に、斑点のある塗りつぶした円、極細の軸線、少量の小さな文字を添える。彩度を抑えた色調。",
+    "when": "線の流れがはっきりした俯瞰写真や、人のいない風景写真に使えます。森の中の道路、複線の線路、横断歩道、広いレンガ敷きなどです。",
+    "tagline": "写真を幾何学的な記号でできた記憶の地図にまとめます。主役は小さく、まわりには大きく余白を取ります。",
     "look": "主役の正体と気持ちを呼び起こす核となる形だけを残し、素朴に簡略化したうえで、三角形、長方形、円、不規則な幾何学の面、細い線で向き、距離、互いの関係を示します。これらの形は繰り返したり、ずれたり、重なったり、薄れたりして、整理し直した記憶の地図のようになり、飾りにはなりません。紙の目、粒子、わずかな印刷のずれは残しつつ、形そのものはすっきりと控えめです。色は写真から取り、やわらかく静かで時を感じる数色にしぼります。主役は小さく、中心からずれても、端に寄っても、切れてもよく、言語を問わない短い言葉、単語、番号、観察メモなどの小さな文字が幾何学の軸に沿って並んだり、形に揃えたりずらしたりして置かれます。",
-    "traits": ["幾何の記憶", "素朴な語り", "幾何学の記号", "紙の質感", "極端な余白", "軸に沿う文字"],
+    "traits": ["幾何学的な記憶", "素朴な物語性", "幾何学的な記号", "紙の質感", "極端な余白", "軸線に沿う文字"],
     "good": [
       "方向や距離を感じる場面：遠くへ続く道、橋、ホームに立つ人",
       "いくつかの形で言い表せる主役：家、一本の木、帆船、傘",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "기하의 기억",
-    "tagline": "사진을 기하학 기호로 이루어진 기억의 지도로 바꿉니다. 주인공은 작고 둘레는 넓은 여백입니다.",
+    "name": "가는 선과 둥근 인장 · 기하학 재구성 · 선향 상자",
+    "old_name": "기하의 기억",
+    "open": "손끝으로 거친 코튼지를 쓸면 드라이 터치로 칠한 색면의 잔잔한 입자감이 느껴져요. 실제 풍경을 몇 개의 기하학적 면으로 나누고, 옆에 둥근 인장 하나와 작은 글씨 몇 줄을 곁들였어요.",
+    "points": [
+      {
+        "title": "보슬보슬한 질감의 침엽수림",
+        "text": "숲속 도로 그림 왼쪽 위에는 '穿过森林'(숲을 지나)라고 적혀 있어요. 빽빽한 침엽수림은 겹쳐진 초록 삼각형으로 바뀌었고, 표면에는 흰 점도 드러나요. 축축하던 나무 수관이 거친 코튼지에 스펀지를 톡톡 두드려 찍은 듯한 보슬보슬한 질감으로 보여요.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "그림자는 발걸음을 끌고 계속 가요",
+        "text": "위에서 내려다본 횡단보도 그림에는 원본 사진 속 행인이 빽빽하지만, 완성된 그림에는 십여 명만 남았어요. 대부분 오른쪽 위를 향해 걷고, 사람들 발밑에서 가늘고 긴 그림자가 비스듬히 뻗어 있어요. 사람 사이를 띄우고 그림자를 길게 빼니, 한순간에 포착된 군중도 계속 앞으로 걷는 듯 보여요.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "프롬프트를 쓸 때 크기부터 정해요. 주인공은 작게 두고 기하학적 면은 가장자리로 갈수록 희미해지게 해요. 그러면 빈 곳에 작은 글씨를 흩어 배치할 자리가 생겨요. 둥근 인장과 가는 선도 제자리를 찾고, 화면이 답답해지지 않아요.",
+    "trick_prompt": "거친 미색 종이 바탕, 주인공을 드라이 터치 알갱이가 있는 기하학적 색면으로 바꾸고 작게 배치, 일부는 가장자리에서 점차 희미해짐; 빈 공간에 얼룩진 단색 원, 아주 가는 축선과 적은 양의 작은 글씨, 낮은 채도.",
+    "when": "선의 흐름이 또렷한 부감 사진이나 텅 빈 풍경 사진에 잘 맞아요. 숲속 도로, 복선 철길, 횡단보도, 넓게 펼쳐진 벽돌 바닥 같은 장면이면 돼요.",
+    "tagline": "사진을 기하학적 기호로 엮은 기억의 지도로 바꿔요. 주인공은 작게 두고 주변은 넓게 비워 둬요.",
     "look": "주인공의 정체와 감정을 떠올리게 하는 핵심 형태만 남겨 천진하게 단순화하고, 삼각형, 사각형, 원, 불규칙한 기하학 면, 가는 선으로 방향과 거리, 서로의 관계를 표시합니다. 이 도형들은 반복되고 어긋나고 겹치고 옅어지며, 다시 정리한 기억의 지도처럼 보일 뿐 장식이 되지 않습니다. 종이 결, 입자, 약간의 인쇄 오차는 남기되 도형 자체는 간결하고 절제되어 있습니다. 색은 사진에서 가져와 부드럽고 조용하며 시간이 느껴지는 몇 가지로 줄입니다. 주인공은 작고, 중심에서 벗어나거나 가장자리에 붙거나 잘려도 되며, 언어 제한 없는 짧은 문장, 단어, 번호, 관찰 메모 같은 작은 글씨가 기하학 축을 따라 놓이거나 도형에 맞춰 정렬되고 어긋납니다.",
-    "traits": ["기하의 기억", "천진한 서사", "기하학 기호", "종이 느낌", "극단적 여백", "축을 따르는 글씨"],
+    "traits": ["기하학적 기억", "소박한 이야기", "기하학적 기호", "종이 질감", "극단적인 여백", "축선 위의 글씨"],
     "good": [
       "방향이나 거리감이 있는 장면: 멀리 이어지는 길, 다리, 승강장에 선 사람",
       "도형 몇 개로 요약되는 주인공: 집, 나무 한 그루, 돛단배, 우산",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "ذاكرة هندسية",
-    "tagline": "يحوّل صورتك إلى خريطة ذاكرة من رموز هندسية، بعنصر صغير وفراغ أبيض واسع.",
+    "name": "خطوط دقيقة وختم دائري · إعادة تركيب هندسي · علبة بخور",
+    "old_name": "ذاكرة هندسية",
+    "open": "تمرّ أطراف الأصابع على ورق قطني خشن، فتُحَسّ حبيبات صغيرة في المساحات اللونية الناتجة عن الفرك الجاف. ويُفكَّك المشهد إلى بضع كتل هندسية، يجاورها ختم دائري وأسطر قليلة من الكتابة.",
+    "points": [
+      {
+        "title": "غابة الصنوبريات تتحول إلى طبعة ذات ملمس جاف",
+        "text": "في صورة الطريق بين الأشجار، تظهر عبارة «穿过森林» في الزاوية العلوية اليسرى، ومعناها «عبر الغابة». تتحول غابة الصنوبريات كلها إلى مثلثات خضراء متراكبة، تتخلل سطوحها نقاط بيضاء. تبدو تيجان الأشجار الرطبة كأنها طبعة جافة الملمس، كأن إسفنجة طبعتها على ورق قطني خشن.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "الظلال تواصل السير",
+        "text": "في صورة ممر المشاة من الأعلى، كانت الصورة الأصلية مكتظة بالمارة، أما العمل النهائي فلم يُبقِ إلا بضعة عشر شخصاً. يتجه معظم الأشخاص نحو أعلى اليمين، وتنسحب تحت أقدامهم ظلال رفيعة وطويلة بزاوية مائلة. ويجعل تباعدُ الأشخاص واستطالةُ الظلال الحشدَ المثبّت في الصورة يبدو كأنه ما زال يتقدم.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "عند كتابة الموجّه، ابدأ بتحديد الحجم: اجعل العنصر الرئيسي صغيراً، ودع الكتل الهندسية تتلاشى تدريجياً عند الأطراف. هكذا تبقى مساحة فارغة لتوزيع الكتابة الصغيرة، ويجد الختم الدائري والخطوط الدقيقة مكاناً لهما، فلا تبدو الصفحة مزدحمة.",
+    "trick_prompt": "خلفية من ورق خشن بلون عاجي، يتحول العنصر الرئيسي إلى كتل هندسية لونية ذات حبيبات من الفرك الجاف، بحجم صغير مع تلاشي جزئي؛ في المساحة الفارغة دائرة مصمتة مبقعة، وخط محوري بالغ الدقة، وقليل من الكتابة الصغيرة، بألوان منخفضة التشبع.",
+    "when": "يناسب ذلك صوراً ملتقطة من الأعلى أو مشاهد مفتوحة ذات مسارات واضحة: طريقاً في الغابة، أو سكة حديد مزدوجة، أو ممر مشاة، أو مساحة كاملة مرصوفة بالطوب.",
+    "tagline": "يحوّل الصورة إلى خريطة ذاكرة مؤلفة من رموز هندسية، مع عنصر رئيسي صغير ومساحة واسعة من البياض تحيط به.",
     "look": "لا يبقى إلا الشكل الأساسي الذي يستعيد هوية العنصر وشعوره، يُبسَّط بطريقة فطرية ثم تُرسم حوله مثلثات ومستطيلات ودوائر ومسطّحات هندسية غير منتظمة وخطوط رفيعة تحدّد الاتجاه والمسافة والعلاقات بين الأشياء. قد تتكرر هذه الأشكال أو تنزاح أو تتراكب أو تتلاشى، كخريطة ذاكرة أُعيد ترتيبها، ولا تكون زينة أبداً. يبقى ملمس الورق والحبيبات وأخطاء الطباعة الطفيفة، بينما تظل الأشكال نفسها نظيفة متحفّظة. تُؤخذ الألوان من الصورة وتُختصر إلى ألوان قليلة ناعمة هادئة كأن الزمن مرّ عليها. العنصر صغير، وقد يبتعد عن المركز أو يلامس الحافة أو يُقتطع؛ وتمتد بضع شذرات نصية صغيرة بأي لغة، كعبارات قصيرة أو كلمات أو أرقام أو ملاحظات، على المحاور الهندسية أو تصطف مع الأشكال وتنزاح عنها.",
-    "traits": ["ذاكرة هندسية", "سرد فطري", "رموز هندسية", "ملمس ورقي", "فراغ أبيض شديد", "نص على المحاور"],
+    "traits": ["ذاكرة هندسية", "سرد طفولي بسيط", "رموز هندسية", "ملمس الورق", "مساحة بيضاء شاسعة", "كتابة محورية"],
     "good": [
       "مشاهد فيها اتجاه أو مسافة: طريق يمتد إلى البعيد، جسر، شخص على رصيف محطة",
       "عناصر تختصرها أشكال قليلة: بيت، شجرة، مركب شراعي، مظلة",
